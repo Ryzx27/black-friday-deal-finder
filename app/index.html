@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday &amp; Cyber Monday Deal Finder</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder with real, hand-checked deals from named stores: sale and usual prices, discounts, check times and an honest verdict on each deal.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="brand"><span class="beacon" aria-hidden="true"></span> Bargain Beacon</p>
+    <p class="tagline">Black Friday &amp; Cyber Monday deals, checked by hand — not scraped, not guessed.</p>
+  </div>
+</header>
+
+<main>
+  <section class="intro" aria-label="About this finder">
+    <h1>Every deal below was checked on Nov 28, 2026.</h1>
+    <p>We read each price on the store&rsquo;s own product page or in a deals roundup that names the store, and we say when and where. The discount is always computed from the two prices shown. A <strong>New low</strong> is the cheapest we can find evidence for; a <strong>Strong price</strong> is a genuinely good cut; a <strong>Routine sale</strong> is real, but small or repeated often. Prices move fast on Black Friday weekend — re-check the store page before you pay.</p>
+    <p class="sale-dates">Best Buy doorbusters end Nov 29 &middot; Walmart &amp; Target sales end Nov 29 &middot; Amazon runs through Cyber Monday, Nov 30</p>
+  </section>
+
+  <section class="controls" aria-label="Search and filter deals">
+    <div class="control-row">
+      <label class="search-label" for="search">Search deals</label>
+      <input id="search" type="search" placeholder="Try &ldquo;airpods&rdquo;, &ldquo;TV&rdquo; or &ldquo;watch&rdquo;&hellip;" autocomplete="off">
+    </div>
+    <div class="control-row" id="category-row" role="group" aria-label="Filter by category"></div>
+    <div class="control-row selects">
+      <label>Store
+        <select id="store-filter" aria-label="Filter by store"></select>
+      </label>
+      <label>Minimum discount
+        <select id="discount-filter" aria-label="Filter by minimum discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort" aria-label="Sort deals">
+          <option value="best">Best deals first</option>
+          <option value="save">Biggest $ savings</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="discount">Highest % off</option>
+        </select>
+      </label>
+      <button id="clear-filters" type="button">Clear filters</button>
+    </div>
+    <p id="count-line" aria-live="polite"></p>
+  </section>
+
+  <section id="board" class="board" aria-label="Deals"></section>
+
+  <section class="method" aria-label="How we check deals">
+    <h2>How we check a deal</h2>
+    <ol>
+      <li><strong>Find it.</strong> We start from the store&rsquo;s own page or a deals roundup that names the store.</li>
+      <li><strong>Read the price.</strong> Sale price and usual price are read as listed, on Nov 28, 2026.</li>
+      <li><strong>Do the math.</strong> The discount is computed from those two prices, so it always adds up.</li>
+      <li><strong>Call it honestly.</strong> A small or repeated cut is labelled a routine sale, even when the percentage looks big against an inflated list price.</li>
+    </ol>
+    <p class="fineprint">All prices in US dollars, before tax. Store links go to the product at that store. Deals can sell out or change price without notice; the check time on each card is when we last saw the price.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Bargain Beacon — a static site. No accounts, no tracking, no prices fetched from anywhere: every deal on this page is data in this site&rsquo;s own files.</p>
+</footer>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
